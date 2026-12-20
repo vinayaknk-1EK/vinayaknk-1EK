@@ -8,7 +8,7 @@
 
 ## Operating principles
 
-<pre><code>ROLE        = Frontend or full-stack engineer
+<pre><code>ROLE        = Devops or SRE 
 LOCATION    = remote
 PUBLIC_REPOS = 8
 COMMUNITY   = 0 followers</code></pre>
